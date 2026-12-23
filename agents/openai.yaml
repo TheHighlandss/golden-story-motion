@@ -1,0 +1,4 @@
+interface:
+  display_name: "黑金叙事动画"
+  short_description: "用翻牌、剪影、音乐卡点和情绪爆发制作黑金叙事动画，支持同步对照"
+  default_prompt: "用 $golden-story-motion 把“临下班又被加活”做成黑金风格的叙事动画，先给我看关键帧。"
